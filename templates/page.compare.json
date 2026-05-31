@@ -1,0 +1,45 @@
+{
+  "sections": {
+    "compare_intro": {
+      "type": "rich-text",
+      "blocks": {
+        "h": {
+          "type": "heading",
+          "settings": {
+            "heading": "Compare OontZ Speakers",
+            "heading_size": "h0"
+          }
+        },
+        "t": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From the pocket-sized Solo to the room-filling 3XL Ultra — find the OontZ that fits your life. All engineered by Cambridge SoundWorks since 1988. Every speaker includes 30-day returns, a 1-year warranty, and real support from Cambridge SoundWorks.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "h",
+        "t"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "full_width": false,
+        "padding_top": 56,
+        "padding_bottom": 16
+      }
+    },
+    "compare_table": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>.oontz-compare{max-width:1180px;margin:0 auto;padding:8px 24px 48px;font-family:inherit}.oontz-compare table{width:100%;border-collapse:collapse;font-size:14px;min-width:1180px}.oontz-compare th,.oontz-compare td{padding:16px 14px;text-align:center;border-bottom:1px solid rgba(6,26,35,0.08);vertical-align:middle;background:#fff}.oontz-compare .row-label{text-align:left;font-weight:700;color:#061A23;background:#EAF2F4;position:sticky;left:0;z-index:2;width:150px;font-size:13px}.oontz-compare thead th{border-bottom:2px solid rgba(6,26,35,0.12);padding:18px 14px;vertical-align:bottom}.oontz-compare thead th.row-label{background:#EAF2F4}.oontz-compare .product-img{width:78px;height:78px;object-fit:contain;border-radius:10px;background:transparent;display:block;margin:0 auto 10px}.oontz-compare .product-name{font-weight:800;font-size:14.5px;color:#061A23;text-decoration:none;display:block;margin-bottom:4px;line-height:1.2}.oontz-compare .product-price{color:#166BFF;font-weight:800;font-size:15px}.oontz-compare tbody tr:nth-child(even) td{background:#F7FAFB}.oontz-compare tbody tr:nth-child(even) .row-label{background:#E3EDF0}.oontz-compare .check{color:#166BFF;font-weight:800;font-size:18px}\n.oontz-compare .oz-why{display:block;font-size:11.5px;font-weight:400;color:rgba(6,26,35,.6);line-height:1.35;margin-top:4px}.oontz-compare .row-label + td b,.oontz-compare td b{font-size:13.5px}\n.oontz-compare .dash{color:rgba(6,26,35,0.25)}.oontz-compare .cta{display:inline-block;padding:10px 16px;background:#166BFF;color:#fff;border-radius:8px;text-decoration:none;font-size:13px;font-weight:700;white-space:nowrap}.oontz-compare .cta:hover{background:#0E4FCC}.oontz-compare th:nth-child(3),.oontz-compare td:nth-child(3){background:#EAF1FF}.oontz-compare tbody tr:nth-child(even) td:nth-child(3){background:#E1EBFF}.oontz-compare thead th:nth-child(3){border-top:3px solid #166BFF}.oontz-compare thead th:nth-child(3)::before{content:'★ MOST POPULAR';display:block;font-size:10px;font-weight:800;letter-spacing:.06em;color:#166BFF;margin-bottom:10px}@media(max-width:768px){.oontz-compare{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:8px 0 32px}.oontz-compare table{min-width:1100px}.oontz-compare .product-img{width:66px;height:66px}.oontz-compare th,.oontz-compare td{padding:12px 10px}.oontz-compare .product-name{font-size:13px}.oontz-compare .row-label{width:100px;font-size:11.5px;padding-left:12px}}</style><div class='oontz-compare'><table><thead><tr><th class='row-label'></th><th><a class='product-name' href='/products/oontz-solo'><img class='product-img' src='https://cdn.shopify.com/s/files/1/0642/4844/7212/products/71nlCQ5HJiL._AC_SX425.jpg' alt='OontZ Angle Solo'>Angle Solo</a><span class='product-price'>$24.99</span></th><th><a class='product-name' href='/products/oontz-angle-3-bluetooth-speaker'><img class='product-img' src='https://cdn.shopify.com/s/files/1/0642/4844/7212/files/Angle_3_Gen_4_Main-Large.jpg' alt='OontZ Angle 3 (4th Gen)'>Angle 3 (4th Gen)</a><span class='product-price'>$27.99</span></th><th><a class='product-name' href='/products/oontz-clip-bluetooth-speaker'><img class='product-img' src='https://cdn.shopify.com/s/files/1/0642/4844/7212/files/ccbd8ea2927ef4b06bf0321e7067fee6d349007b.jpg' alt='OontZ Clip'>Clip</a><span class='product-price'>$34.99</span></th><th><a class='product-name' href='/products/oontz-ultra'><img class='product-img' src='https://cdn.shopify.com/s/files/1/0642/4844/7212/products/Angle_3_ULTRA_black_primary.jpg' alt='OontZ Angle 3 Ultra'>Angle 3 Ultra</a><span class='product-price'>$49.99</span></th><th><a class='product-name' href='/products/oontz'><img class='product-img' src='https://cdn.shopify.com/s/files/1/0642/4844/7212/products/oontzprobluetoothspeaker.jpg' alt='OontZ Angle 3 Pro'>Angle 3 Pro</a><span class='product-price'>$99.99</span></th><th><a class='product-name' href='/products/oontz-angle-3xl-2nd-gen-waterproof-bluetooth-speaker-100-watts-high-quality-sound-bass-100ft-wireless-range-multi-speaker-connection-by-auracasttm-beat-driven-light-show'><img class='product-img' src='https://cdn.shopify.com/s/files/1/0642/4844/7212/files/Angle_3XL_-_Main_2.jpg' alt='OontZ Angle 3XL'>Angle 3XL</a><span class='product-price'>$149.00</span></th><th><a class='product-name' href='/products/oontz-angle-3xl-ultra-2nd-gen'><img class='product-img' src='https://cdn.shopify.com/s/files/1/0642/4844/7212/files/Image1.jpg' alt='OontZ 3XL Ultra (2nd Gen)'>3XL Ultra (2nd Gen)</a><span class='product-price'>$249.00</span></th></tr></thead><tbody><tr><td class='row-label'>Best for</td><td>Desk &amp; travel</td><td>Everyday &amp; gifts</td><td>Clip-on &amp; travel</td><td>Outdoor &amp; pool</td><td>Boat &amp; parties</td><td>Backyard &amp; events</td><td>Parties &amp; events</td></tr><tr><td class='row-label'>Output power</td><td>5W</td><td>12W</td><td><span class='dash'>—</span></td><td>14W</td><td>21W</td><td>120W</td><td>300W</td></tr><tr><td class='row-label'>Battery life</td><td>12 hrs</td><td>14 hrs</td><td>12 hrs</td><td>20 hrs</td><td>15 hrs</td><td><span class='dash'>—</span></td><td>8 hrs</td></tr><tr><td class='row-label'>Waterproof</td><td>IPX7</td><td>IPX5</td><td>IPX7</td><td>IPX7</td><td>IPX7</td><td>IPX5</td><td>IPX5</td></tr><tr><td class='row-label'>Bluetooth range</td><td>80 ft</td><td>100 ft</td><td>100 ft</td><td>100 ft</td><td>100 ft</td><td>100 ft</td><td>100 ft</td></tr><tr><td class='row-label'>Stereo pairing</td><td>Stereo pair (2)</td><td>Stereo pair (2)</td><td>Stereo pair (2)</td><td>Stereo + surround (4)</td><td>Stereo + surround (4)</td><td>AuraCast multi</td><td>AuraCast multi</td></tr><tr><td class='row-label'>Light show</td><td><span class='dash'>—</span></td><td><span class='dash'>—</span></td><td><span class='dash'>—</span></td><td><span class='dash'>—</span></td><td><span class='dash'>—</span></td><td><span class='check'>✓</span></td><td><span class='check'>✓</span></td></tr><tr><td class='row-label'>Karaoke mic in</td><td><span class='dash'>—</span></td><td><span class='dash'>—</span></td><td><span class='dash'>—</span></td><td><span class='dash'>—</span></td><td><span class='dash'>—</span></td><td><span class='dash'>—</span></td><td><span class='check'>✓</span></td></tr><tr><td class='row-label'>Weight</td><td>0.5 lbs</td><td>0.8 lbs</td><td>0.4 lbs</td><td>1.1 lbs</td><td>1.8 lbs</td><td><span class='dash'>—</span></td><td>10.4 lbs</td></tr><tr><td class='row-label'></td><td><a class='cta' href='/products/oontz-solo'>Shop</a></td><td><a class='cta' href='/products/oontz-angle-3-bluetooth-speaker'>Shop</a></td><td><a class='cta' href='/products/oontz-clip-bluetooth-speaker'>Shop</a></td><td><a class='cta' href='/products/oontz-ultra'>Shop</a></td><td><a class='cta' href='/products/oontz'>Shop</a></td><td><a class='cta' href='/products/oontz-angle-3xl-2nd-gen-waterproof-bluetooth-speaker-100-watts-high-quality-sound-bass-100ft-wireless-range-multi-speaker-connection-by-auracasttm-beat-driven-light-show'>Shop</a></td><td><a class='cta' href='/products/oontz-angle-3xl-ultra-2nd-gen'>Shop</a></td></tr></tbody></table></div>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 56
+      }
+    }
+  },
+  "order": [
+    "compare_intro",
+    "compare_table"
+  ]
+}

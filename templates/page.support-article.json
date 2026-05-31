@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "support_article": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<script>window.OONTZ_SEARCH_INDEX_URL=\"{{ 'support-search-index.json' | asset_url }}\";</script>\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin><link href=\"https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap\" rel=\"stylesheet\">\n<link rel=\"stylesheet\" href=\"{{ 'support.css' | asset_url }}\">\n{{ page.content }}\n<script src=\"{{ 'support-search-art.js' | asset_url }}\"></script><script src=\"{{ 'support-copy.js' | asset_url }}\"></script>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "support_article"
+  ]
+}

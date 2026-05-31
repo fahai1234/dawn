@@ -1,0 +1,54 @@
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "Official OontZ store · 300,000+ Amazon reviews · Free shipping (contiguous US) · 30-day returns · 1-year warranty",
+            "text_alignment": "center",
+            "color_scheme": "scheme-3",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-bar-0"
+      ]
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "logo_position": "middle-left",
+        "menu": "",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": true,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "speaker-nav": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<style>.oz-snav{position:relative;z-index:5;background:#fff;border-top:1px solid rgba(6,26,35,0.06);border-bottom:1px solid rgba(6,26,35,0.06)}.oz-snav__inner{max-width:1400px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:8px;min-height:52px}.oz-snav__link{font-size:14px;font-weight:600;color:#061A23;text-decoration:none;padding:14px 14px;white-space:nowrap;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}.oz-snav__link:hover{color:#166BFF}.oz-snav__has{position:relative}.oz-snav__has>.oz-snav__link{display:inline-flex;align-items:center;gap:6px;cursor:pointer}.oz-snav__has>.oz-snav__link svg{width:14px;height:14px;transition:transform .2s}.oz-snav__has:hover>.oz-snav__link,.oz-snav__has:focus-within>.oz-snav__link{color:#166BFF;border-color:#166BFF}.oz-snav__has:hover>.oz-snav__link svg,.oz-snav__has:focus-within>.oz-snav__link svg{transform:rotate(180deg)}.oz-snav__spacer{flex:1}.oz-snav__find{display:inline-flex;align-items:center;gap:8px;background:#166BFF;color:#fff;font-size:14px;font-weight:700;text-decoration:none;padding:9px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,209,199,.28);transition:transform .15s,box-shadow .15s}.oz-snav__find:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,209,199,.4)}.oz-snav__panel{position:absolute;top:100%;left:0;width:760px;max-width:92vw;background:#fff;border:1px solid rgba(6,26,35,0.08);border-radius:14px;box-shadow:0 24px 60px rgba(6,26,35,.16);padding:22px;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .18s,transform .18s,visibility .18s;display:grid;grid-template-columns:1fr 240px;gap:22px}.oz-snav__has:hover .oz-snav__panel,.oz-snav__has:focus-within .oz-snav__panel{opacity:1;visibility:visible;transform:translateY(0)}.oz-snav__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.oz-snav__card{text-decoration:none;color:inherit;border:1px solid rgba(6,26,35,0.07);border-radius:10px;padding:10px;transition:border-color .15s,box-shadow .15s}.oz-snav__card:hover{border-color:#166BFF;box-shadow:0 8px 20px rgba(6,26,35,.07)}.oz-snav__card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;background:#EAF2F4;display:block;margin-bottom:8px}.oz-snav__card__name{font-size:12.5px;font-weight:700;line-height:1.25;color:#061A23}.oz-snav__card__price{font-size:12px;font-weight:700;color:#166BFF;margin-top:2px}.oz-snav__aside{background:linear-gradient(160deg,#061A23,#0E2A38);border-radius:10px;padding:20px;color:#fff;display:flex;flex-direction:column;justify-content:center}.oz-snav__aside h4{color:#fff;font-size:17px;font-weight:800;margin:0 0 6px;line-height:1.2}.oz-snav__aside p{font-size:12.5px;line-height:1.45;opacity:.82;margin:0 0 14px}.oz-snav__aside a{display:inline-flex;align-items:center;gap:6px;background:#166BFF;color:#fff;font-size:13px;font-weight:700;text-decoration:none;padding:9px 14px;border-radius:8px;align-self:flex-start}.oz-snav__aside .oz-snav__all{background:transparent;color:#8FEFE7;padding:8px 0 0;font-size:12.5px}@media(max-width:990px){.oz-snav__inner{gap:0;padding:0 12px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}.oz-snav__inner::-webkit-scrollbar{display:none}.oz-snav__spacer{display:none}.oz-snav__link{padding:13px 10px;font-size:13px}.oz-snav__has>.oz-snav__link svg{display:none}.oz-snav__panel{display:none}.oz-snav__find{order:-1;margin-right:4px;padding:7px 14px;font-size:13px}}</style><div class='oz-snav'><nav class='oz-snav__inner' aria-label='Shop speakers'><a class='oz-snav__find' href='/pages/find-your-speaker'><svg width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='7'/><path d='M21 21l-4.3-4.3'/></svg>Find your speaker</a><div class='oz-snav__has'><a class='oz-snav__link' href='/collections/speakers' aria-haspopup='true'>All speakers<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg></a><div class='oz-snav__panel'><div class='oz-snav__grid'>{%- assign snav_coll = collections['speakers'] -%}{%- for product in snav_coll.products limit: 6 -%}<a class='oz-snav__card' href='{{ product.url }}'><img src='{{ product.featured_image | image_url: width: 200 }}' alt='{{ product.title | escape }}' loading='lazy'><div class='oz-snav__card__name'>{{ product.title | truncate: 32 }}</div><div class='oz-snav__card__price'>{{ product.price | money }}</div></a>{%- endfor -%}</div><div class='oz-snav__aside'><h4>Not sure which one?</h4><p>Answer a few quick questions — where you'll use it, how loud, how portable — and we'll match you to the right OontZ.</p><a href='/pages/find-your-speaker'>Help me choose →</a><a class='oz-snav__all' href='/collections/speakers'>Or browse all speakers →</a></div></div></div><a class='oz-snav__link' href='/collections/waterproof-speakers'>Waterproof</a><a class='oz-snav__link' href='/collections/party-speakers'>Party &amp; loud</a><a class='oz-snav__link' href='/collections/mini-speakers'>Mini &amp; travel</a><a class='oz-snav__link' href='/collections/accessories'>Accessories</a><a class='oz-snav__link' href='/pages/compare'>Compare</a><div class='oz-snav__spacer'></div><a class='oz-snav__link' href='/pages/about'>Our story</a><a class='oz-snav__link' href='/pages/support'>Support</a></nav></div>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header",
+    "speaker-nav"
+  ]
+}
